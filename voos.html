@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Codigo de Voos</h1>
+
+    <form  id="vooform">
+      <label>Voos:</label>
+      <input id="codigoVoo" type="text">
+
+      <label>origem:</label>
+      <input id="origem" type="text">
+
+      <label>destino</label>
+      <input id="destino" type="text">
+
+      <label>Data:</label>
+       <input id="dataPartida" type="date">
+
+       <label>Aviao Id:</label>
+       <input id="aviaoId" type="number">
+
+       <label>custoCombustivel:</label>
+       <input id="custoCombustivel" type="number">
+
+       <label>taxaAeroporto:</label>
+       <input id="taxaAeroporto" type="number">
+
+       <label>lucroMinimoEsperado:</label>
+       <input id="lucroMinimoEsperado" type="number">
+      
+      <select name="Voos" id="Voos"required></select>
+
+      <button type="submit">Enviar</button>
+    </form>
+
+    <div id="cards"></div>
+
+    <script src="./script2.js"></script>
+  </body>
+</html>
